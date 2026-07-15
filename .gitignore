@@ -1,0 +1,13 @@
+.DS_Store
+
+# GitHub Pages uses index.html at the repo root
+school-artworks.html
+
+# Only the embedded videos/posters are needed from these folders
+Cross/*
+!Cross/cross-story.mp4
+!Cross/cross-poster.jpg
+
+Heart/*
+!Heart/mosaic-story.mp4
+!Heart/mosaic-poster.jpg
